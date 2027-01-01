@@ -101,3 +101,8 @@ If you would like to support this project's further development, the creator of 
 PayPal
 
 [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EGBENAC5XBCKS)
+
+More from the author
+======
+
+[Sightline, an app for capturing and annotating the screen on a Mac](https://sightlinemac.com/).
